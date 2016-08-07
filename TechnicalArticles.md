@@ -1,14 +1,3 @@
-
-Try pandoc!
-
-pandoc --from mediawiki --to markdown_github
-
-  from
-to
-
-1.  summary Creating a consistent user experience
-2.  sidebar Sidebar
-
 Creating a Consistent User Experience
 -------------------------------------
 
